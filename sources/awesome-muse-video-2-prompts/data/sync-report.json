@@ -1,0 +1,41 @@
+{
+ "added": 32,
+ "total": 1652,
+ "sources": {
+  "beatapi": {
+   "status": "ok",
+   "parsed": 214,
+   "mode": "full"
+  },
+  "apimodels": {
+   "status": "ok",
+   "parsed": 339,
+   "mode": "full"
+  },
+  "freebeatfit": {
+   "status": "ok",
+   "parsed": 56,
+   "mode": "full"
+  },
+  "plykitai": {
+   "status": "ok",
+   "parsed": 50,
+   "mode": "full"
+  },
+  "mofa": {
+   "status": "ok",
+   "parsed": 225,
+   "mode": "full"
+  },
+  "joguray": {
+   "status": "ok",
+   "parsed": 153,
+   "mode": "full"
+  },
+  "cheercheung": {
+   "status": "ok",
+   "parsed": 874,
+   "mode": "full"
+  }
+ }
+}
